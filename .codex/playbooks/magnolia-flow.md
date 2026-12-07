@@ -40,12 +40,13 @@
 - 重新確認base
 
 ## Deploy機制(light-modules)
-- 純檔案同步:
-  - `devspace sync --path light-modules/:/mgnl-home/modules --upload-only`
+- 以pipeline的commit為來源,用`devspace sync --path light-modules/:/mgnl-home/modules --initial-sync mirrorLocal --no-watch --upload-only`將整個`light-modules/`目錄同步至目標環境的所有app pods
 - 無需import/bootstrap:
   - light module由檔案系統直接讀取,改完即生效
 - 流程:
   - MR merge → 手動觸發對應`deploy:xxx:sync`(`when: manual`,需使用者授權)
+  - Prod使用MR合併後`main`的pipeline。發版前比對各Prod目標最後成功同步的SHA與本次SHA,確認整個`light-modules/`目錄會併入的變更
+  - 完整Prod發版從同一個`main` pipeline執行`deploy:prod:sync`與`deploy:prod-s01:sync`。確認兩個job都成功且SHA一致後,用正式網址多次發起新請求並驗收變更
 
 ## 新增Dialog注意事項
 - 新增前:
