@@ -1,61 +1,61 @@
 {
-  "version": 2,
   "skills": {
     "code-review": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
+      "commit": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "computedHash": "0754aabfc90c431bd4c6136283c4f950deaec881673747d2e4ea01c5d6081e39",
       "skillPath": "skills/engineering/code-review/SKILL.md",
-      "computedHash": "ce86b40a3d1648a0018b712f0c70704e6c2316b2a9b9e915ab116916a31273dc",
-      "commit": "abeeaf95660ba9e8b7c753eb38f441ca707a8823"
+      "source": "mattpocock/skills",
+      "sourceType": "github"
     },
     "differential-review": {
-      "source": "trailofbits/skills",
-      "sourceType": "github",
-      "skillPath": "plugins/differential-review/skills/differential-review/SKILL.md",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
       "computedHash": "41b93cf300a463adf697abb9467fc281fd0b6cdadee1092db8f11619e9be4362",
-      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4"
+      "skillPath": "plugins/differential-review/skills/differential-review/SKILL.md",
+      "source": "trailofbits/skills",
+      "sourceType": "github"
     },
     "platform-apex-test-run": {
-      "source": "forcedotcom/sf-skills",
-      "sourceType": "github",
-      "skillPath": "skills/platform-apex-test-run/SKILL.md",
+      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
       "computedHash": "7af31f0610a56fdc7396f478aab1f5d5f2957021fb655e27a657dce4997f4240",
-      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4"
+      "skillPath": "skills/platform-apex-test-run/SKILL.md",
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github"
     },
     "platform-data-and-tooling-api-context-get": {
-      "source": "forcedotcom/sf-skills",
-      "sourceType": "github",
-      "skillPath": "skills/platform-data-and-tooling-api-context-get/SKILL.md",
+      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
       "computedHash": "a8d105d3a3d2d9e163b56bd5651c95668be7873463f2741d979ca64e88d02e45",
-      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4"
+      "skillPath": "skills/platform-data-and-tooling-api-context-get/SKILL.md",
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github"
     },
     "platform-metadata-api-context-get": {
-      "source": "forcedotcom/sf-skills",
-      "sourceType": "github",
-      "skillPath": "skills/platform-metadata-api-context-get/SKILL.md",
+      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
       "computedHash": "3884fee4f5ad4d1000544cd935683c9db5997da28209ca613b8e1727f7128a18",
-      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4"
+      "skillPath": "skills/platform-metadata-api-context-get/SKILL.md",
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github"
     },
     "platform-metadata-deploy": {
-      "source": "forcedotcom/sf-skills",
-      "sourceType": "github",
-      "skillPath": "skills/platform-metadata-deploy/SKILL.md",
+      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
       "computedHash": "1ff5229efbb496f595ffb6af06d03b3d7d94b3c2ad096b8b5af7d8a7c43496d0",
-      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4"
+      "skillPath": "skills/platform-metadata-deploy/SKILL.md",
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github"
     },
     "platform-metadata-retrieve": {
-      "source": "forcedotcom/sf-skills",
-      "sourceType": "github",
-      "skillPath": "skills/platform-metadata-retrieve/SKILL.md",
+      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
       "computedHash": "91273a1f38fa2a1be9e666ac4cb7533545214b9ae2e6d3a3c546dc2a3020670f",
-      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4"
+      "skillPath": "skills/platform-metadata-retrieve/SKILL.md",
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github"
     },
     "platform-soql-query": {
-      "source": "forcedotcom/sf-skills",
-      "sourceType": "github",
-      "skillPath": "skills/platform-soql-query/SKILL.md",
+      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4",
       "computedHash": "d761957a0de0151abd8b4c88087862568a5f661a825701f5d0c8acfd8323bdb4",
-      "commit": "b09f91fe832e19b1f8c5eddd3bfb418640d997b4"
+      "skillPath": "skills/platform-soql-query/SKILL.md",
+      "source": "forcedotcom/sf-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
