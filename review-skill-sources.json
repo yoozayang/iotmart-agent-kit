@@ -13,10 +13,10 @@
       "license_file": "LICENSES/mattpocock-skills.txt",
       "status": "installed",
       "installed_path": ".agents/skills/code-review",
-      "installed_commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "installed_tree": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
-      "source_blob_sha": "83183e0ad36fd0eef25d37c7e483284b7e34c1f0",
-      "installed_at": "2026-11-09"
+      "installed_commit": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "installed_tree": "6d6cf9478ad19b95ad74071570d8298edc748fcc",
+      "source_blob_sha": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0",
+      "installed_at": "2026-12-07"
     },
     {
       "name": "code-review-and-quality",
