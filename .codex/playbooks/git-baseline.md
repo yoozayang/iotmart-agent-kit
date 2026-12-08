@@ -12,4 +12,4 @@
 - 建立前先`git fetch`;本機或遠端已有含該WI編號的branch時沿用,不重複建立
 - 基準:Salesforce從`origin/Dev`切出;Magnolia依`.codex/playbooks/magnolia-flow.md`從`origin/main`切出
 - 工作目錄有未提交變更時停止並詢問,不得把其他工作帶進新分支
-- 建立或切換後依`.codex/playbooks/wi-development-handoff.md`把Repository與Branch寫進WI Description
+- 建立或切換後依`.codex/playbooks/wi-development-handoff.md`把開發分支填入對應ADO自訂欄位（SF：`Custom.SFBranch`、Magnolia base：`Custom.MagnoliaBaseBranch`、Magnolia light-modules：`Custom.MagnoliaLightModuleBranch`；僅填入本次開發有產生的分支，非上述三repo才寫進WI Description）並更新Development Handoff

@@ -9,7 +9,7 @@ Read `.codex/playbooks/code-review-overlay.md` first for baseline, authorization
 ## Intake
 1. Read the WI via `.codex/playbooks/ado-work-item.md`. Use Description, acceptance criteria, comments, and relations. Unread WI means insufficient evidence for requirement compliance, not invented requirements.
 2. Resolve implementation in order:
-   - `Development Handoff` in Description: repository, exact branch, PR, head.
+   - Dedicated ADO branch fields (`Custom.SFBranch`, `Custom.MagnoliaBaseBranch`, `Custom.MagnoliaLightModuleBranch`) and `Development Handoff` in Description: repository, exact branch, PR, head.
    - WI Pull Request relations: parse PR ID from `vstfs:///Git/PullRequestId/<project>%2F<repo>%2F<id>` (case-insensitive `%2F`); use `az repos pr show --id <id> --org <org>` for repository, source/target, status. Ignore abandoned PRs. One active PR: use it; multiple active or ambiguous completed PRs: ask which.
    - Branch explicitly named in Description/comments: verify remotely with `git ls-remote` and confirm WI number. Never guess from the WI number alone.
 3. Fetch missing refs, use the overlay's diff base, and capture diff/commit list once. Bad refs: stop. Empty diff with no PR: report no implementation, skip code/security review, use `.codex/skills/requirement-review.md`.
