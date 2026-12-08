@@ -10,10 +10,10 @@
     "method": "git-tag",
     "path": "~/.codex/plugins/ponytail"
   },
-  "ui-ux-pro-max": {
-    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "antislop-design": {
+    "repo": "Vanszs/AntiSlopUI",
     "method": "skills",
-    "skills": ["ui-ux-pro-max"],
+    "skills": ["antislop-design"],
     "agents": ["codex", "claude-code"]
   }
 }

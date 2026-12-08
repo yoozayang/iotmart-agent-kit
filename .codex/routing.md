@@ -30,6 +30,7 @@
 | 建立/更新/查詢Agent Wiki | `.agents/skills/agent-wiki/SKILL.md` |
 | 個人工作recap,現在該幹嘛,日會報告,週回顧,DevOps Tracker | `.agents/skills/iotmart-work-recap/SKILL.md`,`.codex/playbooks/mcp-usage.md` |
 | Buzz協作平台事件 | `.agents/skills/buzz-collaboration/SKILL.md` |
+| Web UI開發/視覺重設計/UI審查 | `.codex/playbooks/ui-polish-overlay.md`;新建頁面,版面重構或完整視覺審查再載入全域`antislop-design` |
 
 ## 系統知識與條件流程
 | 涉及範圍 | 追加 |
