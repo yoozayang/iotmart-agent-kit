@@ -14,6 +14,13 @@
   - `_B`:`_A + new_develop`,使用於Dev環境部署
   - `_C`:`_A + new_uat`,使用於UAT環境部署
 
+## GitLab存取
+- Host:`gitlab.advantech.ap-southeast.magnolia-platform.asia`;git一律SSH(Port 9022,依`~/.ssh/config`)
+- API(MR,pipeline,job):header`PRIVATE-TOKEN: $GITLAB_TOKEN`;macOS變數為空時`security find-generic-password -s gitlab-advantech -w`讀入記憶體
+- 無token:SSH push可用`-o merge_request.create -o merge_request.target=main`建MR;查pipeline,merge,觸發job需請使用者建立`api` scope PAT
+- 禁止輸出token或寫入檔案;有API可用時不改用browser;401/404不判定為網路故障
+- MR head:`refs/merge-requests/<iid>/head`
+
 ## Branch Naming
 - 命名依`.codex/playbooks/git-baseline.md`：`<名字>/<type>/<WI編號>_<簡述>`
 - 例：`Matthew/bugfix/40780_PromotionFix`
