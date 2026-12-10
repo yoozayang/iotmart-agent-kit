@@ -15,6 +15,7 @@
 | Code review/PR/已實作WI | `.agents/skills/iotmart-code-review/SKILL.md` |
 | 建立/切換開發branch,Git基準/PR範圍 | `.codex/playbooks/git-baseline.md` |
 | 回寫WI開發交接 | `.codex/playbooks/wi-development-handoff.md` |
+| WI改為待驗證狀態/請PM或需求端驗證 | `.codex/playbooks/wi-development-handoff.md`第6步 |
 | 建立/更新Notion任務紀錄 | `.codex/skills/task-notion-record.md` |
 | 任意Notion寫入 | `.agents/skills/evidence-investigation-documentation/references/content-preservation.md` |
 | 調查repo/系統,整理維運文件 | `.agents/skills/evidence-investigation-documentation/SKILL.md` |
