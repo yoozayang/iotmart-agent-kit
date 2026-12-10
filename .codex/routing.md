@@ -9,6 +9,7 @@
 | 操作 | 必讀入口 |
 | --- | --- |
 | 只讀ADO WI | `.codex/playbooks/ado-work-item.md` |
+| 建立ADO WI/改標題/WI留言@人 | `.codex/skills/ado-work-item-create.md`;開發branch欄位回寫另見`.codex/playbooks/wi-development-handoff.md` |
 | 需求釐清/落差分析 | `.codex/skills/requirement-review.md` |
 | 實作前/設計變更 | `.codex/skills/minimum-sdd.md`;IoTMart WI開發加`.codex/playbooks/git-baseline.md` |
 | Code review/PR/已實作WI | `.agents/skills/iotmart-code-review/SKILL.md` |

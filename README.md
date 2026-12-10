@@ -70,7 +70,7 @@ iotmart-agent-kit/
 │   ├── routing.md             task type -> files to read
 │   ├── knowledge/             store architecture, system boundaries, SAP/SIS, repo map, environments, Salesforce review standards
 │   ├── playbooks/             deploy, prod-validate, uat-compare, mcp-usage, git-baseline, magnolia-flow, sf-skills-overlay, code-review-overlay, wi-development-handoff
-│   └── skills/                requirement-review, minimum-sdd, validation-review, deployment-package
+│   └── skills/                requirement-review, minimum-sdd, validation-review, deployment-package, ado-work-item-create
 ├── .agents/skills/            agent skills (own + third party)
 ├── .gemini/                   Gemini MCP settings and code review style
 ├── .mcp.json                  Claude Code project MCP settings
