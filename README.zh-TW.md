@@ -69,7 +69,7 @@ iotmart-agent-kit/
 │   ├── routing.md             任務類型→要讀的檔案
 │   ├── knowledge/             站點架構,系統邊界,SAP/SIS,repo地圖,環境資訊,Salesforce review標準
 │   ├── playbooks/             deploy,prod-validate,uat-compare,mcp-usage,git-baseline,magnolia-flow,sf-skills-overlay,code-review-overlay,wi-development-handoff
-│   └── skills/                requirement-review,minimum-sdd,validation-review,deployment-package
+│   └── skills/                requirement-review,minimum-sdd,validation-review,deployment-package,ado-work-item-create
 ├── .agents/skills/            agent skill(自有+第三方)
 ├── .gemini/                   Gemini MCP設定與code review風格
 ├── .mcp.json                  Claude Code專案MCP設定
