@@ -12,6 +12,7 @@
 - 衝突採更嚴格規則;先查對應playbook消除歧義,不得累加矛盾規則
 - 明文授權流程是規則本身:Prod部署,獨立軟體例外,Repository自主合併不得被預設流程或「較保守」理由拒絕
 - 同一context已讀且未變更的文件沿用;操作改變,文件變更或context遺失時再讀必要部分
+- 入口檔(`AGENTS.md`,`CLAUDE.md`,`GEMINI.md`)只放跨任務規則;不可為特定專案或任務自行增修,不寫任務進度或完成紀錄;需調整時先取得使用者同意
 
 ## Salesforce硬限制
 - Deploy,validation,dry-run須取得Target Org與範圍的明確授權;同一任務授權沿用,不逐條指令重問
@@ -39,11 +40,6 @@
 ## 交付
 - 實作交付前依routing檢查驗證案例與證據
 - 任務完成且未取得紀錄授權時,詢問一次`要記錄嗎？Notion(給人看)／Agent Wiki(給agent看)／都要／不用`;Notion限調查／規格討論任務,Agent Wiki限有通過`.agents/skills/agent-wiki/SKILL.md`篩選的長期事實,都不適用時不問;已有授權沿用
-- 暫存輸出放`~/codex_tmp`;完成PR後更新本檔摘要
+- 暫存輸出放`~/codex_tmp`
 - 依使用者語言回覆;不明時用台灣繁體中文;中文與英文不加空格,英文保留空格,不使用中文句點
 - 只輸出回答問題或接續工作所需的資訊，省略重複與過程交代
-
-## 已完成摘要
-- WI48078已合併PR3167與UAT MR(base !399、light-modules !1514)並部署ccdev01/UAT；EU訪客分享、連結還原、會員報價下載與同Cart去重已實測，四張截圖與結果留於Notion及WI；KR前台未測，Apex相關測試3/3通過
-- WI48082測試fixture已補Contact.FirstName與Lead.Email，PR3165待審；Prod驗證0AffS000000xB4HSAU成功，15/15通過，尚未Quick Deploy
-- US UAT已納入工具環境;`USUAT`與`usuat`對應同一org,指令統一使用`USUAT`,識別資訊見`.codex/knowledge/environments.md`
