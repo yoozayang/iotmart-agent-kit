@@ -18,6 +18,7 @@
 - Testing：記錄測試場景、預期結果與驗證人。
 - SPEC & WI：更新AzureDevOps工作項狀態。PR合併後，必須將此描述貼回對應WI摘要。
 - Development Handoff：建立PR後，依`.codex/playbooks/wi-development-handoff.md`確認對應ADO分支欄位（`Custom.SFBranch`／`Custom.MagnoliaBaseBranch`／`Custom.MagnoliaLightModuleBranch`，有產生時才填）並更新WI Description的Pull Request與Head Commit
+- Inline說明：建立ADO PR或GitLab MR後，只在非測試類別的關鍵邏輯行加口語inline comment，寫明做什麼、為什麼；不說明格式或可見性調整，不另發總結comment；GitLab無api token時略過並回報
 
 ## [使用者核准即可合併的Repository自主完成]
 - 判定:目標分支的實際branch policy與PR必須只要求目前使用者核准，不要求其他人核准。GitHub與Azure DevOps均以此為準，不以repo owner、organization或write/admin權限推定
